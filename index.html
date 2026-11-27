@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LS POÇOS/SAHAGOFF | Portfólio de Apresentação — Poços Artesianos</title>
+    <meta name="description" content="Portfólio institucional LS POÇOS/SAHAGOFF. Especialistas em perfuração e manutenção de poços artesianos com frota própria.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            navy: '#0B2545',      // Azul marinho profundo
+                            royal: '#134074',     // Azul royal
+                            medium: '#1D63B8',    // Azul médio vibrante
+                            light: '#EBF3FA',     // Azul claro suave
+                            ice: '#F8FAFC',       // Branco gelo
+                        }
+                    },
+                    boxShadow: {
+                        'catalog': '0 12px 36px -8px rgba(11, 37, 69, 0.08)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Fundo institucional sutil em azul marinho e royal */
+        .bg-hero-blue {
+            background-color: #0B2545;
+            background-image: radial-gradient(circle at 15% 20%, rgba(29, 99, 184, 0.35) 0%, transparent 50%),
+                              radial-gradient(circle at 85% 80%, rgba(19, 64, 116, 0.55) 0%, transparent 55%);
+        }
+    </style>
+</head>
+<body class="bg-white text-brand-navy antialiased selection:bg-brand-medium selection:text-white">
+
+    <!-- =====================================================================
+    1. CABEÇALHO SIMPLES E ELEGANTE (LOGO "S" + NOME + TELEFONE)
+    ====================================================================== -->
+    <header class="bg-white border-b border-brand-light sticky top-0 z-30">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Marca LS POÇOS/SAHAGOFF com Logo Vetorial "S" -->
+                <div class="flex items-center gap-3.5">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-navy via-brand-royal to-brand-medium p-2 flex items-center justify-center shadow-sm shrink-0">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                            <!-- Contorno de gota d'água -->
+                            <path d="M32 5C32 5 13 25.5 13 39.5C13 50.2696 21.5066 59 32 59C42.4934 59 51 50.2696 51 39.5C51 25.5 32 5 32 5Z" stroke="#EBF3FA" stroke-width="2.2" stroke-opacity="0.4"/>
+                            <!-- Letra "S" estilizada remetendo ao fluxo de água e perfuração -->
+                            <path d="M40.5 20C38.2 17.4 34.8 16 31 16C24.6 16 20.8 19.6 20.8 24.2C20.8 29.2 25.4 31.2 32.2 33.1C39 35 43.2 37.3 43.2 42.8C43.2 48.2 38.4 51.8 31.5 51.8C26.6 51.8 22.6 50 20 46.7" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <!-- Detalhe interno em azul claro -->
+                            <path d="M37.5 22.3C35.8 20.6 33.4 19.7 30.8 19.7C27 19.7 24.6 21.8 24.6 24.4C24.6 27.3 27.7 28.6 32.2 29.9" stroke="#EBF3FA" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="31.5" cy="55.5" r="2.2" fill="#EBF3FA"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-display font-extrabold text-lg sm:text-2xl tracking-tight text-brand-navy block leading-none">
+                            LS POÇOS<span class="text-brand-medium">/SAHAGOFF</span>
+                        </span>
+                        <span class="text-[11px] font-semibold uppercase tracking-widest text-brand-royal/80 block mt-1">
+                            Poços Artesianos
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Contato Direto (Telefone/WhatsApp exibido no caminhão) -->
+                <a href="https://wa.me/5542999410508" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 bg-brand-light/80 hover:bg-brand-light border border-brand-light px-3 sm:px-4 py-2.5 rounded-2xl transition">
+                    <div class="w-8 h-8 rounded-xl bg-brand-medium text-white flex items-center justify-center shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                        </svg>
+                    </div>
+                    <div class="text-right sm:text-left">
+                        <span class="hidden sm:block text-[10px] font-bold uppercase tracking-wider text-brand-royal">Telefone / WhatsApp</span>
+                        <span class="font-display font-bold text-xs sm:text-base text-brand-navy">42 99941 0508</span>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+    2. CAPA / APRESENTAÇÃO INSTITUCIONAL DIRETA
+    ====================================================================== -->
+    <section class="bg-hero-blue text-white py-16 sm:py-24 relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl space-y-6">
+                <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 border border-white/20">
+                    <span class="w-2 h-2 rounded-full bg-brand-light"></span>
+                    <span class="text-xs font-semibold uppercase tracking-widest text-brand-light">
+                        Portfólio Institucional &bull; LS POÇOS/SAHAGOFF
+                    </span>
+                </div>
+
+                <h1 class="font-display font-extrabold text-3xl sm:text-5xl leading-tight tracking-tight text-white">
+                    Especialistas em Perfuração e Manutenção de Poços Artesianos
+                </h1>
+
+                <p class="text-base sm:text-lg text-brand-light/90 leading-relaxed">
+                    Soluções completas em captação de água subterrânea com frota própria, sondas perfuratrizes de alta capacidade e equipe técnica qualificada para propriedades rurais, residências e empresas.
+                </p>
+
+                <!-- Destaques Institucionais Limpos -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+                    <div class="bg-white/10 border border-white/15 rounded-2xl p-4">
+                        <p class="font-display font-bold text-white text-base">Frota Própria</p>
+                        <p class="text-xs text-brand-light/80 mt-1">Caminhões perfuratrizes e unidades de apoio equipadas.</p>
+                    </div>
+                    <div class="bg-white/10 border border-white/15 rounded-2xl p-4">
+                        <p class="font-display font-bold text-white text-base">Qualidade Técnica</p>
+                        <p class="text-xs text-brand-light/80 mt-1">Execução segura em solo e rocha com máxima eficiência.</p>
+                    </div>
+                    <div class="bg-white/10 border border-white/15 rounded-2xl p-4">
+                        <p class="font-display font-bold text-white text-base">Atendimento Completo</p>
+                        <p class="text-xs text-brand-light/80 mt-1">Do projeto e perfuração à manutenção e regularização.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+    3. SERVIÇOS REALIZADOS (CARDS LIMPOS EM BRANCO E AZUL)
+    ====================================================================== -->
+    <section class="py-16 sm:py-20 bg-brand-ice border-b border-brand-light">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-medium block mb-2">
+                    O Que Fazemos
+                </span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-brand-navy">
+                    Serviços Especializados
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Card 1 -->
+                <div class="bg-white rounded-3xl p-6 border border-brand-light shadow-catalog">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-light text-brand-medium flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-2">
+                        Perfuração de Poços Artesianos
+                    </h3>
+                    <p class="text-sm text-brand-royal/85 leading-relaxed">
+                        Perfuração tubular profunda com equipamentos hidráulicos modernos, revestimento de alta durabilidade e vedação sanitária.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-3xl p-6 border border-brand-light shadow-catalog">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-light text-brand-medium flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-2">
+                        Manutenção e Limpeza Técnica
+                    </h3>
+                    <p class="text-sm text-brand-royal/85 leading-relaxed">
+                        Manutenção preventiva e corretiva, limpeza completa do poço, desinfecção e recuperação de vazão.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-3xl p-6 border border-brand-light shadow-catalog">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-light text-brand-medium flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-2">
+                        Instalação e Retirada de Bombas
+                    </h3>
+                    <p class="text-sm text-brand-royal/85 leading-relaxed">
+                        Içamento e descida de conjuntos motobombas submersos com caminhão guindaste próprio e montagem hidráulica.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-3xl p-6 border border-brand-light shadow-catalog">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-light text-brand-medium flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-brand-navy mb-2">
+                        Outorga e Regularização
+                    </h3>
+                    <p class="text-sm text-brand-royal/85 leading-relaxed">
+                        Suporte técnico completo para documentação, testes de vazão e regularização legal do poço artesiano.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+    4. GALERIA DE OBRAS E EQUIPAMENTOS (FOTOS NA PASTA "fotos/")
+    ====================================================================== -->
+    <section class="py-16 sm:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-medium block mb-2">
+                    Nosso Trabalho na Prática
+                </span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-brand-navy">
+                    Galeria de Obras e Equipamentos
+                </h2>
+                <p class="text-brand-royal/85 text-base mt-2 max-w-2xl">
+                    Conheça nossa frota pesada, sondas perfuratrizes e serviços realizados em campo pela equipe LS POÇOS/SAHAGOFF.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- FOTO 1 -->
+                <article class="bg-brand-ice rounded-3xl overflow-hidden border border-brand-light shadow-catalog flex flex-col">
+                    <div class="bg-brand-navy aspect-[3/4] overflow-hidden relative">
+                        <img src="fotos/PHOTO-2026-10-21-13-57-58.jpg"
+                             alt="Sonda perfuratriz hidráulica montada em caminhão Ford Cargo em operação de perfuração em campo"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x800/134074/FFFFFF?text=Sonda+Perfuratriz%0AFord+Cargo';"
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 bg-white flex-1">
+                        <span class="inline-block px-3 py-1 rounded-full bg-brand-light text-brand-medium text-xs font-bold uppercase tracking-wider mb-2.5">
+                            Perfuração Profunda
+                        </span>
+                        <h3 class="font-display font-bold text-lg text-brand-navy">
+                            Sonda Perfuratriz Hidráulica em Operação
+                        </h3>
+                        <p class="text-sm text-brand-royal/85 mt-1.5 leading-relaxed">
+                            Sonda perfuratriz hidráulica montada em caminhão Ford Cargo posicionada e nivelada para perfuração de poço artesiano em campo.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- FOTO 2 -->
+                <article class="bg-brand-ice rounded-3xl overflow-hidden border border-brand-light shadow-catalog flex flex-col">
+                    <div class="bg-brand-navy aspect-[3/4] overflow-hidden relative">
+                        <img src="fotos/PHOTO-2026-09-26-13-30-02.jpg"
+                             alt="Caminhão azul de manutenção e perfuração de poços artesianos com guindaste amarelo junto à cabeça de poço artesiano"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x800/0B2545/FFFFFF?text=Caminhao+de+Manutencao%0Ae+Cabeca+de+Poco';"
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 bg-white flex-1">
+                        <span class="inline-block px-3 py-1 rounded-full bg-brand-light text-brand-medium text-xs font-bold uppercase tracking-wider mb-2.5">
+                            Manutenção & Instalação
+                        </span>
+                        <h3 class="font-display font-bold text-lg text-brand-navy">
+                            Unidade de Manutenção e Cabeça de Poço
+                        </h3>
+                        <p class="text-sm text-brand-royal/85 mt-1.5 leading-relaxed">
+                            Caminhão equipado com guindaste para içamento de bombas submersas junto à cabeça de poço e tubulação hidráulica instalada.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- FOTO 3 -->
+                <article class="bg-brand-ice rounded-3xl overflow-hidden border border-brand-light shadow-catalog flex flex-col">
+                    <div class="bg-brand-navy aspect-[3/4] overflow-hidden relative">
+                        <img src="fotos/PHOTO-2026-09-26-13-30-00.jpg"
+                             alt="Jato de água sob alta pressão jorrando durante perfuração e limpeza de poço artesiano"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x800/1D63B8/FFFFFF?text=Agua+Subterranea%0Aem+Alta+Vazao';"
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 bg-white flex-1">
+                        <span class="inline-block px-3 py-1 rounded-full bg-brand-light text-brand-medium text-xs font-bold uppercase tracking-wider mb-2.5">
+                            Captação & Vazão
+                        </span>
+                        <h3 class="font-display font-bold text-lg text-brand-navy">
+                            Água Subterrânea em Alta Vazão
+                        </h3>
+                        <p class="text-sm text-brand-royal/85 mt-1.5 leading-relaxed">
+                            Jato de água limpa durante o desenvolvimento e limpeza do poço artesiano em operação pela equipe LS POÇOS/SAHAGOFF.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- FOTO 4 (Destaque em largura total no desktop) -->
+                <article class="md:col-span-3 bg-brand-ice rounded-3xl overflow-hidden border border-brand-light shadow-catalog grid grid-cols-1 lg:grid-cols-12">
+                    <div class="lg:col-span-7 bg-brand-navy aspect-[4/3] lg:aspect-auto lg:h-[460px] overflow-hidden relative">
+                        <img src="fotos/PHOTO-2026-10-21-13-57-59 (1).jpg"
+                             alt="Frota completa da LS POÇOS/SAHAGOFF posicionada no local da obra"
+                             onerror="this.onerror=null;this.src='https://placehold.co/1000x650/0B2545/FFFFFF?text=Frota+Completa+LS+POCOS/SAHAGOFF';"
+                             class="w-full h-full object-cover object-center">
+                    </div>
+                    <div class="lg:col-span-5 p-6 sm:p-8 bg-white flex flex-col justify-center">
+                        <span class="inline-block w-fit px-3 py-1 rounded-full bg-brand-light text-brand-medium text-xs font-bold uppercase tracking-wider mb-3">
+                            Frota Própria LS POÇOS/SAHAGOFF
+                        </span>
+                        <h3 class="font-display font-extrabold text-xl sm:text-2xl text-brand-navy">
+                            Estrutura Completa no Local da Obra
+                        </h3>
+                        <p class="text-sm sm:text-base text-brand-royal/85 mt-3 leading-relaxed">
+                            Frota completa da LS POÇOS/SAHAGOFF posicionada em campo, reunindo o caminhão de manutenção equipado com guindaste e o caminhão perfuratriz Ford Cargo para atendimento ágil e independente.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+    5. RODAPÉ INSTITUCIONAL SIMPLES
+    ====================================================================== -->
+    <footer class="bg-brand-navy text-white py-12 border-t border-brand-royal">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+                
+                <!-- Logo "S" + Nome LS POÇOS/SAHAGOFF -->
+                <div class="flex items-center gap-3.5">
+                    <div class="w-11 h-11 rounded-2xl bg-brand-royal border border-white/20 p-2 flex items-center justify-center shrink-0">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                            <path d="M40.5 20C38.2 17.4 34.8 16 31 16C24.6 16 20.8 19.6 20.8 24.2C20.8 29.2 25.4 31.2 32.2 33.1C39 35 43.2 37.3 43.2 42.8C43.2 48.2 38.4 51.8 31.5 51.8C26.6 51.8 22.6 50 20 46.7" stroke="#FFFFFF" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="31.5" cy="55.5" r="2.4" fill="#EBF3FA"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-white block leading-none">
+                            LS POÇOS/SAHAGOFF
+                        </span>
+                        <span class="text-xs text-brand-light/75 block mt-1">
+                            Perfuração e Manutenção de Poços Artesianos
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Contato e Direitos -->
+                <div class="text-center sm:text-right">
+                    <p class="font-display font-bold text-base text-white">
+                        Contato: 42 99941 0508
+                    </p>
+                    <p class="text-xs text-brand-light/70 mt-1">
+                        &copy; 2026 LS POÇOS/SAHAGOFF. Todos os direitos reservados.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
